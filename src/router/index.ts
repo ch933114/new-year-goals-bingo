@@ -1,8 +1,11 @@
-import { createRouter, createWebHashHistory } from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 
+const routerBase =
+  window.location.hostname === 'ch933114.github.io' ? '/new-year-goals-bingo/' : '/'
+
 const router = createRouter({
-  history: createWebHashHistory(import.meta.env.BASE_URL),
+  history: createWebHistory(routerBase),
   routes: [
     {
       path: '/',
